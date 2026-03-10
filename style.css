@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #1e272e;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  color: #00cec9;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #00cec9;
+}
+
+/* Home */
+.home {
+  height: 100vh;
+  background: linear-gradient(to right, #6c5ce7, #00cec9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.home img {
+  width: 150px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  border: 4px solid white;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 25px;
+  background-color: white;
+  color: #6c5ce7;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+/* About */
+.about {
+  padding: 60px 40px;
+  background-color: #f1f2f6;
+}
+
+.about h2, .about h3 {
+  color: #2d3436;
+  margin-bottom: 10px;
+}
+
+.about ul {
+  margin-left: 20px;
+}
+
+/* Projects */
+.projects {
+  padding: 60px 40px;
+}
+
+.project-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  background-color: #dfe6e9;
+  padding: 20px;
+  width: 280px;
+  border-radius: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Contact */
+.contact {
+  padding: 60px 40px;
+  background-color: #f1f2f6;
+}
+
+form {
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+}
+
+input, textarea, button {
+  padding: 10px;
+  margin: 10px 0;
+}
+
+button {
+  background-color: #6c5ce7;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #1e272e;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .project-container {
+    flex-direction: column;
+  }
+
+  .navbar {
+    flex-direction: column;
+  }
+}

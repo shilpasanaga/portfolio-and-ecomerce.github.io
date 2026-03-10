@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HealthCare Store</title>
+
+<style>
+
+/* GENERAL */
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f5f5f5;
+}
+
+/* NAVBAR */
+nav{
+background:#0a9396;
+color:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav h1{
+margin:0;
+}
+
+.cart{
+background:white;
+color:#0a9396;
+padding:5px 10px;
+border-radius:5px;
+font-weight:bold;
+}
+
+/* HERO */
+.hero{
+background:#94d2bd;
+padding:50px;
+text-align:center;
+}
+
+.hero h2{
+margin-bottom:10px;
+}
+
+/* PRODUCTS */
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+padding:30px;
+}
+
+.card{
+background:white;
+padding:15px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 2px 5px rgba(0,0,0,0.2);
+}
+
+.card img{
+width:120px;
+height:120px;
+}
+
+.card h3{
+margin:10px 0;
+}
+
+.price{
+color:#0077b6;
+font-weight:bold;
+}
+
+button{
+background:#0a9396;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#005f73;
+}
+
+/* FOOTER */
+footer{
+background:#0a9396;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<h1>HealthCare Store</h1>
+<div class="cart">
+Cart: <span id="cartCount">0</span>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<h2>Your Online Health Partner</h2>
+<p>Buy medicines and health products easily</p>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products">
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/2966/2966327.png">
+<h3>Vitamin Tablets</h3>
+<p class="price">₹250</p>
+<button onclick="addCart()">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/3774/3774299.png">
+<h3>Hand Sanitizer</h3>
+<p class="price">₹120</p>
+<button onclick="addCart()">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/4320/4320371.png">
+<h3>Face Mask Pack</h3>
+<p class="price">₹180</p>
+<button onclick="addCart()">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://cdn-icons-png.flaticon.com/512/3774/3774347.png">
+<h3>Digital Thermometer</h3>
+<p class="price">₹350</p>
+<button onclick="addCart()">Add to Cart</button>
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>©️ 2026 HealthCare Store | Stay Healthy</p>
+</footer>
+
+<script>
+
+/* CART FUNCTION */
+let count = 0;
+
+function addCart()
+{
+count++;
+
+document.getElementById("cartCount").innerText = count;
+
+alert("Product added to cart!");
+}
+
+</script>
+
+</body>
+</html>
